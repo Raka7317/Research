@@ -1,0 +1,26 @@
+component,quantity,value,unit,note
+preprocessing,lexical features (15) + StandardScaler,0.016348250006558374,ms/URL,CPU
+preprocessing,char n-gram TF-IDF transform,0.19687089999206364,ms/URL,CPU
+preprocessing,character encoding for DeepTCN,0.013508849995560013,ms/URL,CPU
+training,TF-IDF fit + transform (train part),149.75030639997567,s,"575,407 URLs, CPU"
+training,SGD branch fit,11.271931900002528,s,CPU
+training,Isolation Forest fit,3.5999169000133406,s,CPU
+training,meta-learner (Random Forest) fit,2.4566891999857035,s,validation part
+training,"DeepTCN, one epoch (measured)",153.38645140000153,s,batch 512; the main run used 10 epochs
+training,"DeepTCN, 10 epochs (= 10 x measured epoch)",1533.8645140000153,s,estimate
+training,DeepTCN peak GPU memory,1112.287109375,MiB,
+AL update (500 labels),SGD partial_fit,57.655899989185855,ms,
+AL update (500 labels),"DeepTCN fine-tune, 2 epochs",0.2405317000229843,s,
+AL update (500 labels),meta-learner refit on validation part,3.593979199999012,s,
+AL update (500 labels),re-score validation part (SGD + DeepTCN),8.455900300003123,s,"123,301 URLs"
+inference,"DeepTCN batch 1, device",1.140990333321194,ms/URL,cuda
+inference,"DeepTCN batch 1, CPU",1.770399666662949,ms/URL,
+inference,DeepTCN parameters,439298.0,count,
+DistilBERT,parameters,66954241.0,count,
+DistilBERT,"inference batch 1 incl. tokenisation, device",10.858204000105616,ms/URL,"cuda, fp16 autocast on GPU"
+DistilBERT,"inference batch 128 incl. tokenisation, device",1.8773834960938984,ms/URL,"cuda, fp16 autocast on GPU"
+DistilBERT,"inference batch 512 incl. tokenisation, device",2.345392724606654,ms/URL,"cuda, fp16 autocast on GPU"
+DistilBERT,"inference batch 1, CPU",36.96823333254239,ms/URL,fp32
+DistilBERT,training step (batch 128),1.0141425200010417,s,measured over 20 steps
+DistilBERT,"training, 1 epoch on the full training part",4559.584769924683,s,ESTIMATE = measured step x steps per epoch
+DistilBERT,training peak GPU memory,3856.75830078125,MiB,

@@ -1,0 +1,19 @@
+stream,detector,first_detect_delay,false_alarms_before_drift,total_fires
+A_score_perturbation,ADWIN delta=0.0005,40.0,0,1
+A_score_perturbation,ADWIN delta=0.002,32.0,0,1
+A_score_perturbation,ADWIN delta=0.01,29.0,0,1
+A_score_perturbation,PageHinkley lam=4,15.0,0,44
+A_score_perturbation,PageHinkley lam=8,32.0,0,8
+A_score_perturbation,PageHinkley lam=16,78.0,0,1
+A_score_perturbation,DDM drift_level=2.5,508.0,0,1
+A_score_perturbation,DDM drift_level=3.0,619.0,0,1
+A_score_perturbation,DDM drift_level=4.0,838.0,0,1
+B_input_drift,ADWIN delta=0.0005,,0,0
+B_input_drift,ADWIN delta=0.002,,0,0
+B_input_drift,ADWIN delta=0.01,473.0,0,1
+B_input_drift,PageHinkley lam=4,94.0,0,6
+B_input_drift,PageHinkley lam=8,376.0,0,1
+B_input_drift,PageHinkley lam=16,834.0,0,1
+B_input_drift,DDM drift_level=2.5,1398.0,0,1
+B_input_drift,DDM drift_level=3.0,1696.0,0,1
+B_input_drift,DDM drift_level=4.0,2315.0,0,1

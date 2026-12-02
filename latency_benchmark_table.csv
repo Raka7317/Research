@@ -1,0 +1,7 @@
+Component,Per-sample (ms),Batch size,Device
+"ML Branch (SGD, CPU)",0.0023798500042175874,2000,CPU
+Isolation Forest (CPU),0.06570484999974724,2000,CPU
+"DL Branch (TCN+Attn, single-sample)",2.106346199994732,1,cuda
+"DL Branch (TCN+Attn, batch=512)",0.06646790000377223,512,cuda
+"Meta-Learner (Random Forest, CPU)",0.09138214999984484,2000,CPU
+"Hybrid Pipeline (single-sample, sum of parts)",2.265813049998542,1,Mixed

@@ -1,0 +1,72 @@
+{
+  "global_seed": 42,
+  "split": "70/15/15 stratified, random_state=42",
+  "max_len": 200,
+  "tfidf": {
+    "ngram": [
+      2,
+      6
+    ],
+    "max_features": 80000,
+    "min_df": 2,
+    "sublinear_tf": true
+  },
+  "sgd": {
+    "loss": "log_loss",
+    "alpha": 1e-05
+  },
+  "tcn": {
+    "epochs": 10,
+    "lr": 0.0005,
+    "weight_decay": 1e-05,
+    "batch": 512,
+    "dropout": 0.4
+  },
+  "iso": {
+    "trees": 200,
+    "contamination": 0.05
+  },
+  "meta_rf": {
+    "trees": 200,
+    "max_depth": 6
+  },
+  "threshold": 0.5264462039338679,
+  "drift_start": 92476,
+  "al": {
+    "uncertainty_budget": 500,
+    "confidence_threshold": 0.15,
+    "min_drift_triggers": 1,
+    "max_rounds": 5,
+    "tcn_finetune_epochs": 2,
+    "tcn_finetune_lr": 0.0001,
+    "batch_size": 128,
+    "window_size": 100
+  },
+  "main_al": {
+    "budget": 500,
+    "query_strategy": "uncertainty+random"
+  },
+  "seeds": {
+    "al": 5,
+    "attacks": 2,
+    "natural": 3,
+    "v4_al": 5,
+    "v4_dedup": [
+      11,
+      12,
+      13
+    ]
+  },
+  "repeated": {
+    "random": 6,
+    "domain": 10,
+    "train_frac": 0.3,
+    "epochs": 6
+  },
+  "hf": {
+    "model": "distilbert-base-uncased",
+    "epochs": 1,
+    "maxlen": 96,
+    "batch": 128
+  }
+}
